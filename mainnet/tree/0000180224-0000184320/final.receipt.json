@@ -1,0 +1,43 @@
+{
+  "chain": {
+    "genesis": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "bip34_height": 1034383
+  },
+  "before": {
+    "height": 180224,
+    "block_hash": "469ca1a00e246644ccabf3b9af260574d695d961769ae4a98ffef7c08f3e49f0",
+    "num_leaves": 18604753,
+    "live_utxos": 6227717,
+    "roots": [
+      "6b5d99eb318ed96aaa903acfe23af4c636ed86a4b0e431f03eae0f8dff4b18e5",
+      "eca68e32ab81ad31af25e9063f6a73fa1c617cc01329c40f07f8bbbc35b4bef2",
+      "b1c9f242bc882a7c1d6ac62c0b94a30679b1d14948d246adaac47106d57a03aa",
+      "b71de816ba5bdf7fb764282ac7bde248bf1a5b252675e7b2cddce679a7c62b73",
+      "7b770034f08d920059950d7fd9a0c15ba78797e9831a5a54b90f649519cc1df3",
+      "b574d3de1f7a8b1ba1c11bdad0dbaa8a1f6e11de359afb1dd52f0a615d20e581",
+      "9693361c9c44e6cf410d47a3a3dc3171fa8388ede475290c98808c896a62a9ec",
+      "9041a4affe361bb9f9d7a4606bfb6ccbf3a115b95bdb23e1e1bcd054bae793b9",
+      "cc8ee0ec359884a63292e73c55d1078987b1c4b6de7cf4750df286b50297d371",
+      "b09d0b611ff4aea8c55ad19e0a608e13f081c092256535205076d1b5ccb125aa",
+      "34836cd4f31dd2170d155ef0873843b191957fcd21fbdad591cc4b87b0da3c13",
+      "fa85e774c6e9f704618c77f9d3989b0709ab322c2a876ff9e73225892a6cdef2",
+      "99690a38a199cee79cd4cd6ac98f5f9d14bdecc73c20680caea57f9b7d196b1b"
+    ]
+  },
+  "after": {
+    "height": 184320,
+    "block_hash": "619f506c22214b1b723387c34bba4c08e6b8114325d4a0e0becd42f3cbaafd18",
+    "num_leaves": 18911238,
+    "live_utxos": 6303310,
+    "roots": [
+      "576fb7cf8dace008868bb7cf9f2f41516477a1eef0f71a08a7009bad2ab324eb",
+      "a7e2a452559c2a22b8f929d57ea36b4131ace5fbfe199d8538ba1eae9488a0d3",
+      "14e38c315cae5ba3cac8d074c835948c081425f46e835d8cffbef3222f8d3fff",
+      "21fb4b24455bde351e9e512b75f2e47cf01d3302e6753eb94d18f33cba0b3e7a",
+      "c890456a41b85a5eeb32b0ebba0463b0d3bfe61ba6bf4fd5427227f4e6a7d047",
+      "553ed2fe28e935db2fb5ebbb7c1439c40ca8c7047125d23de3a04db5eba39787"
+    ]
+  },
+  "bip30_safe_until": 2147483648,
+  "statement": "ddb358a8defe4cb2ccfbf9ce64599259431d297ceb865efbe769bf6bca8f303b"
+}

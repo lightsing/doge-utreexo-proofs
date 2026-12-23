@@ -1,0 +1,43 @@
+{
+  "chain": {
+    "genesis": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "bip34_height": 1034383
+  },
+  "before": {
+    "height": 191488,
+    "block_hash": "6b18514d5e6d3b2124d8a931453a481d9fa62d47ddf61312e4d7331b31f4ca4d",
+    "num_leaves": 19448259,
+    "live_utxos": 6518600,
+    "roots": [
+      "69d92923ba761df4025880a1282087f02342e968de8c6af4e59f49eba757311a",
+      "c0cbb44efe3e81856388664c11bbeca69ef3ee3943e8ad87d91e7b62f77005d9",
+      "7cfcc843d3c45699bfee9df0ac3931acfd1dd0ff7586f8cb96803daa50ef49dc",
+      "ee3fc0b5fd6c279d5a35303e0c9f13e3204f3290d276a04af265c6326cfd95f9",
+      "3cc4f4cabf88b6958cc3ca021b52cabb93e3c0cfbd6394fdfc69cc59af34f87f",
+      "11e4ba62fdf7c8239c9a368c86fb188ea2bc208eeeaa1feb1e2aae84d3450c07",
+      "6a89c5e1df159e21cf72b1950e9063c0921b84d915abf98758d2cf8f4b73d602",
+      "6f8a32ebebd2effe69bc4ac9fdad2f44f877505cbde9767f5ade8455c0875eac",
+      "12e2b445da084bcd802e3df445477652229b4d899cdc4367b84fe95e0d597bb0",
+      "75dbdce2f3c1f61fcf564ad482434a336f209dfe71a7bfca4aebd2150d009423"
+    ]
+  },
+  "after": {
+    "height": 192512,
+    "block_hash": "a8b24fb3b987114516acf9b590796684bda32b07f59cfe822558e4fa4d0a448a",
+    "num_leaves": 19529969,
+    "live_utxos": 6545530,
+    "roots": [
+      "e3d6724e212fae97d24de0c395ae9172d78c970fb4e94e972cab180c0dcf651a",
+      "71bb87a3f7934f772dcda4621e2f9387e9da44e67b5cdf73e57e30e993db150b",
+      "a91221de5151f7acd89bf4d0c6bc7706a5e9168dd306c184009faaff6078e22c",
+      "dd458c11ca67fc4c1b3f4734514850f232eb6a499cc65684e1c67accaae4cc4d",
+      "ecf58a92ecaf577ff4be4c4c7d5efe43d0bcbd6c6112884cd7b9040e8ef76077",
+      "90db8c30950a6a967adbb4ec9b38b8dc49c0546a40ee3452cefb2dce63a58334",
+      "05c51658b8eb27f080474fd5ef1bf3acce4b225cb3b2e5e1a093bf39136f67fa",
+      "5472c6d39fcbda4f1ff193c233e0a8330ee117781fbbf7f5ea941876fbcbda7c",
+      "583bed3a83f9b0195208afd20b3f60149c5597e96bc3cf6d860125df318848b2"
+    ]
+  },
+  "bip30_safe_until": 2147483648,
+  "statement": "16edc3dacf30130405292f90bf9ef1487914af3274c28b878a7de7b5da432a36"
+}
