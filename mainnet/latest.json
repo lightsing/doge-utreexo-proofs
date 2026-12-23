@@ -2,6 +2,6 @@
   "network": "mainnet",
   "guest": "guest-v1",
   "leaf_blocks": 1024,
-  "height": 152576,
-  "block_hash": "a12ce79003dfa5817cf326dca8e2801e0744a09742bcb34492355fdc2cdd1133"
+  "height": 166912,
+  "block_hash": "cd0e8eb979fe217079afa6b0ac73f0d47667f7108e5a66ba1e929c7d2cb150a4"
 }
