@@ -1,0 +1,25 @@
+{
+  "chain": {
+    "genesis": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "bip34_height": 1034383
+  },
+  "before": {
+    "height": 0,
+    "block_hash": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "num_leaves": 0,
+    "live_utxos": 0,
+    "roots": []
+  },
+  "after": {
+    "height": 1024,
+    "block_hash": "d9d7c45227d61d98deafc5bccc3480dcd6cbff96c0e2105976aadd18a3cc03b7",
+    "num_leaves": 1026,
+    "live_utxos": 1023,
+    "roots": [
+      "66d4fe96dc659e93f17d6ee9aa2b2c65a24ffd6e65505d203d1217331f6d2fb3",
+      "86bba1da36446d97bcfd570509746864bf59547a38ac180d59e4ad51c251ccd4"
+    ]
+  },
+  "bip30_safe_until": 1386474927,
+  "statement": "ec53a659cde797dabf2df7067ed8bdd930c8ae4e844cff556389f472aa4669a2"
+}
