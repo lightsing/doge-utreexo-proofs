@@ -1,0 +1,45 @@
+{
+  "chain": {
+    "genesis": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "bip34_height": 1034383
+  },
+  "before": {
+    "height": 975872,
+    "block_hash": "861126d2f98d104e608ecaf15f6f2a468f5110d880fe713af2b7c0d06c6f2cb9",
+    "num_leaves": 62969364,
+    "live_utxos": 16820831,
+    "roots": [
+      "33fe3bb06d883ee315336ca6d8195dde87a01ae8b3252eba57bc3637af54538c",
+      "89d5c0eeda301e6b9793b6890dfb834c5ee9a9abb4d7c1fdb20836421b5c30a7",
+      "782a9c00041cdfbd0af00d8eb81c6c1d4830f1f1e7b5c07b53545d0a72ff47d6",
+      "63aa6c0b7137cf7589c1ca256e989e06fc590501b00b200ca0c9c633b1dc42e4",
+      "98c24a45d22e4ff4d321adb6fef921714264f4f7474d4df5bc37fb4eea5bcc07",
+      "515c3ab0d032c79ffd86a15d7b2a53365ca4a9fc72b5a3f63cad497c6e1972e9",
+      "c21dab7d2ba5eb569edd2a1fe58a10f9335926bafcb7998a58ccd9b4828fa3e2",
+      "36861f30cd85eaba08fd6bc507256cdce5454c540f359fcc077b708503a48d91",
+      "5fbb8dd50ed2b3a0f052fa17d506b30171a6421d7f99faf1b15a7a83b967ce86",
+      "719e4f82bdbcf841535d090af67dbb8af80c7c1e4c7e0cafea0af9339df68fdc",
+      "1767b291852207c28e09980b3ecebd5945e2f5c63f41848d5fbe95502c7d276a"
+    ]
+  },
+  "after": {
+    "height": 976896,
+    "block_hash": "6ffdee38bf09bbe335ea3d81b585939ab448f4ac6fba3f922d7a1c3feaae611d",
+    "num_leaves": 63004739,
+    "live_utxos": 16825275,
+    "roots": [
+      "760a5284a6c65744e1eafeee1c2a316358a6e5f69807dd45a3bcf6c0deced19a",
+      "3c81ba0bf451f02f9bdceedf136b20f1843cf9be771fecef955b08a783cdcb46",
+      "fb51950d7143a94d305bc3bbba794c293af02754ca952a7115fea11be9df073e",
+      "ceac408f452face84258290713674f9eba057c5ebebf0120d2e0f1fe0445df4a",
+      "70de9ce4960eee21bf1d1252759bab7b34deb239c3b096b6980fbe6c334215db",
+      "2fc9be68c953b00f895e28b5d57f1d5914eb59ac5309484dafc3d44c568b59be",
+      "6be796c6b4fcbba6a803034de7649a0a0d31361b3a4183673d6207102a9bfb18",
+      "c63101bd79ad7c003785abb3df5976943f5f0d6b24645de892ad9e5aef56b81d",
+      "043a8b660b66ef5459be36ce0d84efccd7d27de2f1afabada21750a31847ba24",
+      "f6e4b87ac23b149d95a7119eab8b9615d8fe02a757b22b3ee15d3102a2937a8f"
+    ]
+  },
+  "bip30_safe_until": 2147483648,
+  "statement": "362c311bd199310e8becd8a7f1d5d993cc68c1f678b8f080b8f295942155ac61"
+}
