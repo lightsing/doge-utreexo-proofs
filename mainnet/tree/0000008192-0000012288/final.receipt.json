@@ -1,0 +1,39 @@
+{
+  "chain": {
+    "genesis": "1a91e3dace36e2be3bf030a65679fe821aa1d6ef92e7c9902eb318182c355691",
+    "bip34_height": 1034383
+  },
+  "before": {
+    "height": 8192,
+    "block_hash": "31f84c17763b44d99fb78aeb60e170af9f8ecacabba3031e4e1c366955f776f5",
+    "num_leaves": 180281,
+    "live_utxos": 91877,
+    "roots": [
+      "ddb3637c8a27d689d99e1267a2e829c3c815e3a77371fd530d2f50e217a1f94f",
+      "25b8fa923e84723f492cb3df2f5b9c4b058d23d6f867437ae350dfd293ef0478",
+      "046f4fc8aeaf01e3773b53027e4125b37671653c891c65aeec7f2e48d603a5d0",
+      "b80bacdefa0e2e62b4d1bd0ee14445bc254777f2b6c5add9842cab90dda7c6a3",
+      "d4e5fa727e459e6ddb36ddeea6e908b835b284025da8f1fd5d01cc50ba99bbcc",
+      "37fca7cc548e2257b2465f915ab82d9a810738295fce5879113b1ba03159465e",
+      "8108d8f1e978ecc08e995ebacb0bc98cdd026114260901718ee5255c7440795a"
+    ]
+  },
+  "after": {
+    "height": 12288,
+    "block_hash": "95486ff304bfb99af9cd934d87113adae15b9bab6e0f0fdefd25226c096251b2",
+    "num_leaves": 525269,
+    "live_utxos": 225719,
+    "roots": [
+      "b6b6e5b2f50ae0ab0554ca0ff8d71a6f10156d9c81af07e0367ac127f77c517c",
+      "05f5ec11293f0c6f7732be0f6d873aa53933154c0d4c5879ba7971b653ef9853",
+      "3766c1e2a7634b5324aa3d5f3616527a3b18d776c91759eff96758eb3a80e0ff",
+      "4c37cafda779651e0f1a1c562754533af72901f7da84f379059a688c2a99e8da",
+      "a355dfc0e78594ac385244a622b2dc11b21dddaa28c68fdee42a55c8497e0cc1",
+      "f058233b03b0adbddab645eab60ad9e785867612b9b288f19ce2d6c2dc70052d",
+      "6f6bb1fabab1c4d4a67515f499beb082214be4e49b0ec305e9057460eb290612",
+      "07fb6bc3e9e3bc721774f59adf458087ae679b26ba440d6122d6c5eb8fbc856a"
+    ]
+  },
+  "bip30_safe_until": 1386873475,
+  "statement": "919c4a616476f6c8f8e5ce5da219b5d356336f1a130d070d8814642ea13a21fc"
+}
